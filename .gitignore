@@ -1,0 +1,31 @@
+# Build Results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment Files (Keep secrets safe!)
+.env
+appsettings.Development.json
+local.settings.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# OS Generated
+.DS_Store
+Thumbs.db
